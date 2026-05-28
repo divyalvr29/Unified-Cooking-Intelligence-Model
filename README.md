@@ -54,4 +54,4 @@ python3 inference.py        # writes panels to outputs/samples/
 
 Better than (or equal to) the ResNet build on every task. **All three pass on
 a single model / single forward pass.** Path to these numbers — including two
-failed runs and the head-swap that fixed it — is in `DEVLOG.md`.
+failed runs and the head-swap that fixed it.
