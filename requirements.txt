@@ -1,0 +1,9 @@
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+torchvision==0.18.1
+ultralytics==8.3.0
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+pycocotools==2.0.7
+matplotlib==3.8.4
+pyyaml==6.0.1
